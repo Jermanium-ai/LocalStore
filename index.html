@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="user.css">
+    <link rel="stylesheet" href="dark-mode.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">LocalShop</div>
+        <div class="navbar-right">
+            <button class="theme-toggle-main" id="mainThemeToggle" title="Toggle dark mode">🌙</button>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+            <button class="logout-btn" id="logoutBtn" style="display: none;">
+                <i class="fas fa-sign-out-alt"></i>
+            </button>
+            <a href="login.html" class="login-link" id="loginLink">Login</a>
+        </div>
+    </header>
+
+    <section class="search-bar">
+        <div class="search-container">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="Search products...">
+        </div>
+    </section>
+
+    <section class="categories">
+        <div class="category active">
+            <i class="fas fa-utensils"></i>
+            <span>Food</span>
+        </div>
+        <div class="category">
+            <i class="fas fa-home"></i>
+            <span>Daily</span>
+        </div>
+        <div class="category">
+            <i class="fas fa-wine-glass"></i>
+            <span>Drinks</span>
+        </div>
+        <div class="category">
+            <i class="fas fa-paint-brush"></i>
+            <span>Crafts</span>
+        </div>
+    </section>
+
+    <main class="product-grid">
+        <!-- Product Cards -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/apple.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Organic Apples</h4>
+                <p class="price">₹120</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/orange.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Organic Oranges</h4>
+                <p class="price">₹100</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/paumagranat.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Organic Pomegranate</h4>
+                <p class="price">₹200</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/Stawberry.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Organic Strawberry</h4>
+                <p class="price">₹300</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/mango.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Organic Mango</h4>
+                <p class="price">₹250</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/water.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Mineral Water</h4>
+                <p class="price">₹20</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/juice.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Fresh Orange Juice</h4>
+                <p class="price">₹80</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/pottery.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Handmade Pottery</h4>
+                <p class="price">₹450</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/craft.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Craft Decor Set</h4>
+                <p class="price">₹600</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image">
+                <img src="images/soap.jpeg" alt="Product">
+            </div>
+            <div class="product-info">
+                <h4>Handmade Soap Set</h4>
+                <p class="price">₹350</p>
+                <button class="add-cart-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <nav class="bottom-nav">
+        <div class="nav-item active">
+            <i class="fas fa-home"></i>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-th-large"></i>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-shopping-bag"></i>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-user"></i>
+        </div>
+    </nav>
+
+    <!-- Product Detail Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button class="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="product-image">
+                    <img src="https://via.placeholder.com/400" alt="Product">
+                </div>
+                <div class="product-details">
+                    <h3>Product Name</h3>
+                    <p class="price">₹120</p>
+                    <p class="description">Fresh and organic product from local farmers. Best quality guaranteed.</p>
+                    <div class="quantity-selector">
+                        <button class="qty-btn minus">
+                            <i class="fas fa-minus"></i>
+                        </button>
+                        <span class="qty">1</span>
+                        <button class="qty-btn plus">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="add-to-cart-btn">
+                    Add to Cart • ₹120
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Panel -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items">
+            <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-footer">
+            <div class="total">
+                <span>Total:</span>
+                <span class="total-amount">₹0</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- User/About Panel -->
+    <div class="user-panel" id="userPanel">
+        <div class="user-header">
+            <div class="user-profile">
+                <div class="profile-image">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>Welcome to LocalShop</h3>
+                    <p>Your Neighborhood Marketplace</p>
+                </div>
+            </div>
+        </div>
+        <div class="user-content">
+            <div class="about-section">
+                <h4><i class="fas fa-store"></i> About Us</h4>
+                <p>LocalShop connects you with the finest local produce and products. We believe in supporting local farmers and artisans while bringing quality products to your doorstep.</p>
+            </div>
+            <div class="features-section">
+                <h4><i class="fas fa-star"></i> Why Choose Us?</h4>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Fresh, locally sourced products</li>
+                    <li><i class="fas fa-check-circle"></i> Support local farmers and artisans</li>
+                    <li><i class="fas fa-check-circle"></i> Same-day delivery</li>
+                    <li><i class="fas fa-check-circle"></i> Quality guaranteed</li>
+                </ul>
+            </div>
+            <div class="contact-section">
+                <h4><i class="fas fa-envelope"></i> Contact Us</h4>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope-open"></i> support@localshop.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Local Street, City - 400001</p>
+            </div>
+            <div class="orders-section" id="userOrdersSection">
+                <h4><i class="fas fa-box-open"></i> Your Orders</h4>
+                <div id="userOrdersList" class="list"></div>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

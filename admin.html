@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Dashboard - LocalShop</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin-style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <div class="admin-container">
+    <header class="navbar">
+      <div class="logo">LocalShop - Admin</div>
+      <div class="navbar-right">
+        <button class="theme-toggle-main" id="mainThemeToggle" title="Toggle dark mode">🌙</button>
+        <button id="logoutAdmin" class="btn" style="display:none;">Logout</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="admin-login" id="adminLoginSection">
+        <div class="admin-auth auth-container">
+          <div class="logo">
+            <h1>🌾 LocalShop Admin</h1>
+            <p>Sign in to manage products & orders</p>
+          </div>
+
+          <div class="form-container">
+            <form class="auth-form login-form active" id="adminLoginForm">
+              <h2 class="form-title">Admin Sign In</h2>
+
+              <div class="form-group">
+                <label for="adminUser">Username</label>
+                <input type="text" id="adminUser" placeholder="admin" required>
+                <span class="error-message"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="adminPass">Password</label>
+                <div class="password-input-group">
+                  <input type="password" id="adminPass" placeholder="••••••" required>
+                  <button type="button" class="toggle-password" data-target="adminPass" id="toggleAdminPass"><i class="fas fa-eye"></i></button>
+                </div>
+                <span class="error-message"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Sign In</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-panel" id="adminPanel" style="display:none;">
+        <nav class="tabs">
+          <button class="tab-btn active" data-tab="products">Products</button>
+          <button class="tab-btn" data-tab="customers">Customers</button>
+          <button class="tab-btn" data-tab="orders">Orders</button>
+        </nav>
+
+        <div class="tab-content">
+          <div id="products" class="tab active">
+            <h3>Products</h3>
+            <form id="productForm" class="product-form">
+              <input id="prodName" placeholder="Product name" required>
+              <input id="prodPrice" placeholder="Price" required type="number" step="0.01">
+              <input id="prodImage" placeholder="Image URL">
+              <button type="submit" class="btn btn-primary">Add / Update Product</button>
+            </form>
+
+            <div id="productList" class="list"></div>
+            <button id="exportProducts" class="btn">Export Products CSV</button>
+          </div>
+
+          <div id="customers" class="tab">
+            <h3>Customers</h3>
+            <div id="customerList" class="list"></div>
+            <button id="exportCustomers" class="btn">Export Customers CSV</button>
+          </div>
+
+          <div id="orders" class="tab">
+            <h3>Orders</h3>
+            <div id="orderList" class="list"></div>
+            <button id="exportOrders" class="btn">Export Orders CSV</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Admin dashboard - data stored locally (localStorage)</p>
+    </footer>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

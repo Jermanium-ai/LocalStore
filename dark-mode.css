@@ -1,0 +1,203 @@
+/* Dark Mode Support for Main Site */
+/* This file enhances dark mode support for style.css, cart.css, and user.css */
+
+:root {
+    --primary: #228B8D;
+    --primary-dark: #1a6b6e;
+    --bg-color: #F9FAFB;
+    --surface: #FFFFFF;
+    --text: #1F2937;
+    --text-secondary: #6B7280;
+    --border: #E5E7EB;
+    --shadow: rgba(0, 0, 0, 0.05);
+}
+
+html.dark-mode {
+    --bg-color: #111827;
+    --surface: #1F2937;
+    --text: #F3F4F6;
+    --text-secondary: #D1D5DB;
+    --border: #374151;
+    --shadow: rgba(0, 0, 0, 0.3);
+}
+
+/* Body */
+html.dark-mode body {
+    background-color: var(--bg-color);
+    color: var(--text);
+}
+
+/* Navbar */
+html.dark-mode .navbar {
+    background-color: var(--surface);
+    box-shadow: 0 2px 4px var(--shadow);
+}
+
+html.dark-mode .cart-count {
+    background-color: var(--primary);
+}
+
+/* Search Bar */
+html.dark-mode .search-container input {
+    background-color: var(--surface);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+html.dark-mode .search-container input::placeholder {
+    color: var(--text-secondary);
+}
+
+html.dark-mode .search-icon {
+    color: var(--text-secondary);
+}
+
+/* Categories */
+html.dark-mode .category {
+    background-color: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+html.dark-mode .category.active {
+    background-color: var(--primary);
+    color: #FFFFFF;
+    border-color: var(--primary);
+}
+
+/* Product Cards */
+html.dark-mode .product-card {
+    background-color: var(--surface);
+    border-color: var(--border);
+}
+
+html.dark-mode .product-card:hover {
+    box-shadow: 0 10px 25px var(--shadow);
+}
+
+html.dark-mode .product-price {
+    color: var(--primary);
+}
+
+html.dark-mode .add-to-cart-btn {
+    background-color: var(--primary);
+    color: #FFFFFF;
+}
+
+html.dark-mode .add-to-cart-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+/* Modal */
+html.dark-mode .modal-content {
+    background-color: var(--surface);
+    color: var(--text);
+}
+
+html.dark-mode .close-modal {
+    color: var(--text);
+}
+
+html.dark-mode .close-modal:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Cart Panel */
+html.dark-mode .cart-panel {
+    background-color: var(--surface);
+}
+
+html.dark-mode .cart-header {
+    background-color: var(--primary);
+}
+
+html.dark-mode .cart-items {
+    background-color: var(--bg-color);
+}
+
+html.dark-mode .cart-item {
+    background-color: var(--surface);
+    border-color: var(--border);
+}
+
+html.dark-mode .close-cart {
+    color: var(--text);
+    background: none;
+}
+
+html.dark-mode .close-cart:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+html.dark-mode .checkout-btn {
+    background-color: var(--primary);
+    color: #FFFFFF;
+}
+
+html.dark-mode .checkout-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+/* User Panel */
+html.dark-mode .user-panel {
+    background-color: var(--surface);
+}
+
+html.dark-mode .user-header {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+}
+
+html.dark-mode .close-user {
+    color: var(--text);
+    background: none;
+}
+
+html.dark-mode .close-user:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+html.dark-mode .user-content {
+    background-color: var(--bg-color);
+}
+
+/* Buttons */
+html.dark-mode .logout-btn {
+    color: var(--text);
+}
+
+html.dark-mode .logout-btn:hover {
+    color: var(--primary);
+}
+
+html.dark-mode .login-link {
+    color: var(--primary);
+}
+
+html.dark-mode .login-link:hover {
+    color: var(--primary-dark);
+}
+
+/* Bottom Navigation */
+html.dark-mode .bottom-nav {
+    background-color: var(--surface);
+    border-top-color: var(--border);
+}
+
+html.dark-mode .nav-item {
+    color: var(--text-secondary);
+}
+
+html.dark-mode .nav-item.active {
+    color: var(--primary);
+}
+
+/* Transitions */
+html.dark-mode body,
+html.dark-mode .navbar,
+html.dark-mode .search-container input,
+html.dark-mode .product-card,
+html.dark-mode .modal-content,
+html.dark-mode .cart-panel,
+html.dark-mode .user-panel {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
